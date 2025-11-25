@@ -17,5 +17,11 @@ int main(){
     } else {
         cout << " nie jest bezkwadratowa." << endl;
     }
+
+  if (liczba <= 0) {
+        cerr << "Blad: Liczba musi byc dodatnia!" << endl;
+        return 1;
+    }
+
   return 0;
 }
